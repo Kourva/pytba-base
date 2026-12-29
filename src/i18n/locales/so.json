@@ -1,0 +1,41 @@
+{
+  "start": {
+    "welcome": "⁀➴ Salaan {name}",
+    "welcome_back": "⁀➴ Ku soo dhawow, {name}",
+    "admin": "Maamule",
+    "subtitle": "Ku soo dhawow Botka Aasaasiga ah ee Telegram\n\nCaawinaad ma heli kartaa /help soo dir\nSi aad u tijaabiso amarka tusaalaha /ping soo dir",
+    "menu_help": "❓ Caawinaad",
+    "menu_language": "🌐 Luqad",
+    "menu_example": "⚡ Tusaale"
+  },
+  "help": {
+    "title": "·ᴥ· Botka Aasaasiga ah ee Telegram",
+    "intro": "Kani waa qaab bilow ah botarro Telegram async ah. Koobi faylka tusaalaha oo dhis sifadaada.",
+    "start": "★ Si aad u furto menu-ga ugu weyn /start soo dir.",
+    "help": "★ Si aad u aragto fariintan /help soo dir.",
+    "language": "★ Isticmaal /language si aad u beddelo luqadda botka.",
+    "example": "★ Si aad u tijaabiso faylka tusaalaha /ping ama /echo <text> soo dir.",
+    "footer": "Tani waa waxa oo dhan ee aad u baahan tahay inaad ka ogaato botkan!"
+  },
+  "common": {
+    "back": "◀ Dib",
+    "unknown": "Wax baa qaldan, mar kale isku day."
+  },
+  "errors": {
+    "unknown": "Wax baa qaldan, mar kale isku day.",
+    "unauthorized": "Badhankan adiga laguma talagalin.",
+    "banned": "Looma ogola inaad botkan isticmaasho."
+  },
+  "language": {
+    "title": "Dooro luqad",
+    "usage": "Isticmaal /language en, /language fa, /language ru, /language tr ama /language so.",
+    "changed": "Luqadda waxaa loo beddelay {lang}."
+  },
+  "example": {
+    "ping": "Pong! Tirada ping-gaaga: {count}",
+    "again": "Ping mar kale",
+    "menu": "Si aad u tijaabiso amarka tusaalaha /ping soo dir.\nSi aad u celiso qoraalkaaga /echo <text> soo dir.",
+    "echo": "Waxaad tidhi: {text}",
+    "echo_usage": "Isticmaal /echo <text>."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "start": {
+    "welcome": "⁀➴ Merhaba {name}",
+    "welcome_back": "⁀➴ Tekrar hoş geldin, {name}",
+    "admin": "Yönetici",
+    "subtitle": "Temel Telegram Botuna hoş geldin\n\nYardım için /help gönder\nÖrnek komutu denemek için /ping gönder",
+    "menu_help": "❓ Yardım",
+    "menu_language": "🌐 Dil",
+    "menu_example": "⚡ Örnek"
+  },
+  "help": {
+    "title": "·ᴥ· Temel Telegram Botu",
+    "intro": "Bu, async Telegram botları için bir başlangıç şablonudur. Örnek dosyayı kopyala ve kendi özelliğini yap.",
+    "start": "★ Ana menüyü açmak için /start gönder.",
+    "help": "★ Bu mesajı görmek için /help gönder.",
+    "language": "★ Bot dilini değiştirmek için /language kullan.",
+    "example": "★ Örnek handler'ı denemek için /ping veya /echo <text> gönder.",
+    "footer": "Bu bot hakkında bilmen gereken her şey bu!"
+  },
+  "common": {
+    "back": "◀ Geri",
+    "unknown": "Bir şeyler ters gitti, tekrar dene."
+  },
+  "errors": {
+    "unknown": "Bir şeyler ters gitti, tekrar dene.",
+    "unauthorized": "Bu düğme sana ait değil.",
+    "banned": "Bu botu kullanmana izin verilmiyor."
+  },
+  "language": {
+    "title": "Bir dil seç",
+    "usage": "/language en, /language fa, /language ru, /language tr veya /language so kullan.",
+    "changed": "Dil {lang} olarak değiştirildi."
+  },
+  "example": {
+    "ping": "Pong! Ping sayın: {count}",
+    "again": "Tekrar ping at",
+    "menu": "Örnek komutu denemek için /ping gönder.\nYazdığını tekrar etmek için /echo <text> gönder.",
+    "echo": "Şöyle dedin: {text}",
+    "echo_usage": "/echo <text> kullan."
+  }
+}

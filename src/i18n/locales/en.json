@@ -1,0 +1,41 @@
+{
+  "start": {
+    "welcome": "⁀➴ Hello {name}",
+    "welcome_back": "⁀➴ Welcome back, {name}",
+    "admin": "Admin",
+    "subtitle": "Welcome to Telegram Bot Base\n\nSend /help to get help message\nSend /ping to try an example command",
+    "menu_help": "❓ Help",
+    "menu_language": "🌐 Language",
+    "menu_example": "⚡ Example"
+  },
+  "help": {
+    "title": "·ᴥ· Telegram Bot Base",
+    "intro": "This is a starter template for async Telegram bots. Copy the example handler and build your own feature.",
+    "start": "★ To open the main menu send /start.",
+    "help": "★ To see this message send /help.",
+    "language": "★ Use /language to change the bot language.",
+    "example": "★ To try the example handler send /ping or /echo <text>.",
+    "footer": "This is all you need to know about this bot!"
+  },
+  "common": {
+    "back": "◀ Back",
+    "unknown": "Something went wrong, try again."
+  },
+  "errors": {
+    "unknown": "Something went wrong, try again.",
+    "unauthorized": "This button is not for you.",
+    "banned": "You are not allowed to use this bot."
+  },
+  "language": {
+    "title": "Choose a language",
+    "usage": "Use /language en, fa, ru, tr or so.",
+    "changed": "Language changed to {lang}."
+  },
+  "example": {
+    "ping": "Pong! Your ping count: {count}",
+    "again": "Ping again",
+    "menu": "Send /ping to try an example command.\nSend /echo <text> to repeat your text.",
+    "echo": "You said: {text}",
+    "echo_usage": "Use /echo <text>."
+  }
+}
