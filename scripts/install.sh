@@ -8,7 +8,7 @@ SERVICE="${SERVICE_NAME:-tg-bot}"
 RUN_USER="${SUDO_USER:-$(id -un)}"
 PYTHON="${PYTHON:-python3}"
 CONF="/etc/default/$SERVICE"
-REPO_URL="${REPO_URL:-https://github.com/Kourva/tg-bot-base.git}"
+REPO_URL="${REPO_URL:-https://github.com/Kourva/pytba-base.git}"
 BRANCH="${BRANCH:-main}"
 
 if [[ $EUID -ne 0 ]]; then
