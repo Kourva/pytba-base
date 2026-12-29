@@ -11,7 +11,7 @@ fi
 APP_DIR="${APP_DIR:-$(pwd)}"
 SERVICE_NAME="${SERVICE_NAME:-tg-bot}"
 BRANCH="${BRANCH:-main}"
-REPO_URL="${REPO_URL:-https://github.com/Kourva/tg-bot-base.git}"
+REPO_URL="${REPO_URL:-https://github.com/Kourva/pytba-base.git}"
 VENV="$APP_DIR/.venv"
 
 log() { printf '%s %s\n' "$(date '+%F %T')" "$*"; }
