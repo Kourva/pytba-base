@@ -1,4 +1,5 @@
 <div align="center">
+    <img width="1392" height="752" alt="wide-github-social-banner-16-9" src="https://github.com/user-attachments/assets/c750807e-a5a3-4e51-8481-510f5d069786" />
     <h3><b>Telegram Bot Base</b></h3>
     <p>A clean async Telegram bot base. Async, sqlite, i18n, CF proxy, ruff.</p>
 </div>
