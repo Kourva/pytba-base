@@ -25,8 +25,8 @@
 Requires Python 3.10+, git, and pip.
 
 ```bash
-git clone https://github.com/Kourva/tg-bot-base
-cd tg-bot-base
+git clone https://github.com/Kourva/pytba-base
+cd pytba-base
 
 python3 -m venv .venv
 
