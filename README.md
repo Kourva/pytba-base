@@ -182,5 +182,5 @@ Feature to build:
 
 <br><br>
 
-# ＃ Credits
-Derived from [Kourva/AwesomeChatGPTBot](https://github.com/Kourva/AwesomeChatGPTBot) and [Kourva/OnlineSimBot](https://github.com/Kourva/OnlineSimBot). Thanks for starring the project! :star:
+# ＃ <3
+Thanks for starring the project! :star:
